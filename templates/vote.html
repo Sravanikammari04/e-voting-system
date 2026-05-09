@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vote</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            width: 350px;
+        }
+
+        .option {
+            margin: 10px 0;
+            padding: 10px;
+            background: #f1f1f1;
+            border-radius: 8px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+<div class="card">
+    <h2>🗳️ Cast Your Vote</h2>
+
+    <form method="POST">
+        <div class="option">
+            <input type="radio" name="candidate" value="BJP" required> BJP
+        </div>
+
+        <div class="option">
+            <input type="radio" name="candidate" value="BRS"> BRS
+        </div>
+
+        <div class="option">
+            <input type="radio" name="candidate" value="Janasena"> Janasena
+        </div>
+
+        <div class="option">
+            <input type="radio" name="candidate" value="Congress"> Congress
+        </div>
+
+        <button type="submit">Submit Vote</button>
+    </form>
+</div>
+</body>
+</html>

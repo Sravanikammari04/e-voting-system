@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Results</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            width: 300px;
+        }
+
+        p {
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+<div class="card">
+    <h2>📊 Voting Results</h2>
+
+    <p>BJP: {{votes['BJP']}}</p>
+    <p>BRS: {{votes['BRS']}}</p>
+    <p>Janasena: {{votes['Janasena']}}</p>
+    <p>Congress: {{votes['Congress']}}</p>
+</div>
+</body>
+</html>
